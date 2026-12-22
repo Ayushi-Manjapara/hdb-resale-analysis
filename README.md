@@ -8,7 +8,7 @@ The analysis examines price trends, differences between towns,
 and how prices vary by property age and storey range.
 
 ## Tools Used
-- Exce, MySQL 
+- Excel, MySQL 
 
 ## Data source
 https://data.gov.sg/datasets?topics=housing&resultId=d_8b84c4ee58e3cfc0ece0d773c8ca6abc
