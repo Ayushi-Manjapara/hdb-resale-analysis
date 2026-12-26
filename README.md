@@ -14,7 +14,7 @@ and how prices vary by property age and storey range.
 https://data.gov.sg/datasets?topics=housing&resultId=d_8b84c4ee58e3cfc0ece0d773c8ca6abc
 
 ## Data Preparation
-- Duplicates and nulls were removed in Excel before loading the data to SQL.
+- Checked for missing values and duplicate. Duplicates were kept because the data has no unique ID and they may be separate sales.
 - Created a database and raw data table.
 - Checked missing values, potential duplicates, numeric values,
   whitespace, and categories.
